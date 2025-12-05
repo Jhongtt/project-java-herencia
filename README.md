@@ -21,4 +21,4 @@ Vehiculo
 
 Captura de pantalla de la salida por consola:
 
-jjajcjsvjdvj
+jjajcjsvjdvj# project-java-herencia
